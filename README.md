@@ -1,2 +1,3 @@
 # lot-pub-a
-lot 前端静态文件与 Inlet 入口文件
+
+前端静态文件与 Inlet 入口文件，由私有仓库 CI 发布。
