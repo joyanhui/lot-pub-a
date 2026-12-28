@@ -1,7 +1,7 @@
 3
 syx-v7
 lot
-9
+1
 223.5.5.5 119.29.29.29
 http://lot-pub-a.leiyanhui.com/inlet-device.txt
 txt://lot-inlet.leiyanhui.com
@@ -9,7 +9,7 @@ txt://lot-inlet.xintai.sd.cn
 http://lot-pub-a.leiyanhui.com/inlet-device.txt
 http://lot-inlet-hz.oss-cn-hangzhou.aliyuncs.com/inlet-device.txt
 http://lot-inlet-sim-and-txtfile-1300834997.cos.ap-guangzhou.myqcloud.com/inlet-device.txt
-http://lot-pub-a.leiyanhui.com/inlet-device.txt
+http://lot-jia.leiyanhui.com:19007/inlet-device.txt
 tcp://lot-a.jia.leiyanhui.com:19006
 tcp://lot-b.jia.leiyanhui.com:19006
 tcp://lot-jia.leiyanhui.com:17006
