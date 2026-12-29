@@ -16,8 +16,8 @@
     vi: { app: 'Quay lại APP', h5: 'Quay lại bản web', site: 'Quay lại trang chủ trang web chính thức' },
     th: { app: 'กลับไปแอป', h5: 'กลับไปเวอร์ชันเว็บ', site: 'กลับไปหน้าแรกเว็บไซต์ทางการ' }
   }
-  var base = window.__MANUAL_BASE__ || '/website/docs'
-  if (base.slice(-1) !== '/') base += '/'
+  var scriptUrl = document.currentScript && document.currentScript.src ? document.currentScript.src : window.location.href
+  var base = new URL('.', scriptUrl).pathname
   var params = new URLSearchParams(window.location.search)
   var theme = params.get('theme')
   if (theme === 'dark' || theme === 'light') {
@@ -63,10 +63,10 @@
       var ret = params.get('return') || ''
       var valid = ret.charAt(0) === '/' && ret.charAt(1) !== '/' && ret.indexOf('\\') < 0
       link.textContent = '‹ ' + text.h5
-      link.href = valid ? ret : base.replace(/docs\/$/, '')
+      link.href = valid ? ret : new URL('../', new URL('.', scriptUrl)).href
     } else {
       link.textContent = '‹ ' + text.site
-      link.href = base.replace(/docs\/$/, '')
+      link.href = new URL('../', new URL('.', scriptUrl)).href
     }
     var header = document.querySelector('header.header .title-wrapper') || document.querySelector('header.header')
     if (header) {
