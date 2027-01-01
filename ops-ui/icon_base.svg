@@ -9,11 +9,11 @@
       <path d="M256 44c86 104 150 176 150 262a150 150 0 1 1-300 0c0-86 64-158 150-262z"/>
     </clipPath>
   </defs>
-  <rect width="512" height="512" fill="#26262a"/>
+  <rect width="512" height="512" fill="#17304f"/>
   <path d="M256 44c86 104 150 176 150 262a150 150 0 1 1-300 0c0-86 64-158 150-262z" fill="url(#drop)"/>
   <g clip-path="url(#dropClip)" fill="none" stroke="#bffbff" stroke-linecap="round">
     <path d="M96 330c70-44 150-58 224-34" stroke-width="13" opacity="0.9"/>
     <path d="M118 362c62-36 128-42 186-18 40 17 82 16 116-2" stroke-width="13"/>
   </g>
-  <circle cx="348" cy="386" r="17" fill="#c9feff"/>
+  <circle cx="348" cy="386" r="17" fill="#f5a623"/>
 </svg>
